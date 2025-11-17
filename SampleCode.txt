@@ -1,0 +1,114 @@
+python code 
+
+# sandbox_echo_add.py
+import sys
+
+# Read all input from stdin at once
+inputs = sys.stdin.read().splitlines()
+
+# Ask for A
+print("Enter a number A:")
+a = int(inputs[0])
+print(f"You entered: {a}")
+
+# Ask for B
+print("Enter a number B:")
+b = int(inputs[1])
+print(f"You entered: {b}")
+
+# Show sum
+print(f"The sum is: {a + b}")
+
+# Optional extra input
+if len(inputs) > 2:
+    print("Enter a number C:")
+    c = int(inputs[2])
+    print(f"You entered: {c}")
+    print(f"The double of {c} is: {c * 2}")
+
+
+
+cpp code
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+
+    cout << "Enter number A:" << endl;
+    cin >> a;
+    cout << "You entered: " << a << endl;
+
+    cout << "Enter number B:" << endl;
+    cin >> b;
+    cout << "You entered: " << b << endl;
+
+    cout << "The sum is: " << (a + b) << endl;
+
+    if (cin >> c) {
+        cout << "Enter number C:" << endl;
+        cout << "You entered: " << c << endl;
+        cout << "The double of " << c << " is: " << (c * 2) << endl;
+    }
+
+    return 0;
+}
+
+
+java code
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter number A:");
+        int a = sc.nextInt();
+        System.out.println("You entered: " + a);
+
+        System.out.println("Enter number B:");
+        int b = sc.nextInt();
+        System.out.println("You entered: " + b);
+
+        System.out.println("The sum is: " + (a + b));
+
+        if (sc.hasNextInt()) {
+            System.out.println("Enter number C:");
+            int c = sc.nextInt();
+            System.out.println("You entered: " + c);
+            System.out.println("The double of " + c + " is: " + (c * 2));
+        }
+
+        sc.close();
+    }
+}
+
+
+
+
+javascript
+
+
+const fs = require('fs');
+
+// Read all input from stdin
+const input = fs.readFileSync(0, 'utf-8').split('\n');
+
+console.log("Enter number A:");
+const a = parseInt(input[0]);
+console.log("You entered: " + a);
+
+console.log("Enter number B:");
+const b = parseInt(input[1]);
+console.log("You entered: " + b);
+
+console.log("The sum is: " + (a + b));
+
+if (input.length > 2) {
+    console.log("Enter number C:");
+    const c = parseInt(input[2]);
+    console.log("You entered: " + c);
+    console.log("The double of " + c + " is: " + (c * 2));
+}
