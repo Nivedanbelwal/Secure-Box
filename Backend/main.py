@@ -3,7 +3,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from summarize import router as summarize_router
 
-app = FastAPI(title="SecureBox API", version="1.0")
+app = FastAPI(title="SafeBox API", version="1.0")
 
 # Enable CORS for frontend (React)
 app.add_middleware(
@@ -16,7 +16,7 @@ app.add_middleware(
 
 @app.get("/")
 def root():
-    return {"message": "SecureBox API running 🚀"}
+    return {"message": "SafeBox API running 🚀"}
 
 # Include summarize route
 app.include_router(summarize_router, prefix="/api")

@@ -112,3 +112,21 @@ if (input.length > 2) {
     console.log("You entered: " + c);
     console.log("The double of " + c + " is: " + (c * 2));
 }
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "This program will enter an infinite loop!" << endl;
+
+    // Infinite while loop
+    while (true) {
+        cout << "Looping forever..." << endl;
+    }
+
+    cout << "This line will never execute." << endl;
+
+    return 0;
+}
+

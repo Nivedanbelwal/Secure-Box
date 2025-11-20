@@ -1,4 +1,3 @@
-# sandbox_worker.py
 """
 Windows-friendly SandboxWorker
 
@@ -49,7 +48,7 @@ class SandboxWorker:
             return s
         return s[:limit] + "\n\n[output truncated]\n"
 
-    # ---------------- helper: safe environment ----------------
+    # -- helper: safe environment -----
     def _safe_environment(self) -> Dict[str, str]:
         """
         Minimal sanitized environment to prevent subprocess from 
@@ -67,7 +66,7 @@ class SandboxWorker:
         }
         return env
 
-    # ---------------- helper: kill process group (Windows friendly) ----------------
+    # --- helper: kill process group (Windows friendly)
     def _kill_process_group(self, proc: subprocess.Popen):
         """
         Attempt to terminate the process and its children on Windows:
@@ -96,7 +95,7 @@ class SandboxWorker:
         except Exception:
             pass
 
-    # ---------------- core runner used by language executors ----------------
+    # --- core runner used by language executors -
     def _run_subprocess(self, cmd, cwd, input_text=""):
         """
         Launch subprocess on Windows in a new process group, capture output,

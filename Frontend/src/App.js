@@ -211,7 +211,7 @@ function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <h1>🛡️ SecureBox - Secure Code Execution</h1>
+        <h1>🛡️ SafeBox - Secure Code Execution</h1>
         <p>Run your code safely in a sandboxed environment</p>
       </header>
 

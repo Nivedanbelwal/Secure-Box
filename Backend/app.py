@@ -1,5 +1,5 @@
 """
-SecureBox Backend API (Flask)
+SafeBox Backend API (Flask)
 
 Features:
 - Secure sandboxed code execution (via SandboxWorker)
@@ -57,7 +57,7 @@ submissions = {}
 def index():
     """Root endpoint: shows basic API info."""
     return jsonify({
-        "message": "🛡️ SecureBox Backend API",
+        "message": "🛡️ SafeBox Backend API",
         "version": "1.3.0",
         "endpoints": {
             "health": "/api/health",
@@ -74,7 +74,7 @@ def health_check():
     return jsonify({
         "status": "healthy",
         "timestamp": datetime.now().isoformat(),
-        "service": "SecureBox Backend",
+        "service": "SafeBox Backend",
         "gemini_enabled": bool(api_key)
     })
 
