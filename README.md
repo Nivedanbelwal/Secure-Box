@@ -1,6 +1,6 @@
-# SecureBox – Online Code Execution & Evaluation Platform
+# Safe-Box – Online Code Execution & Evaluation Platform
 
-SecureBox is a web-based platform designed to securely execute user-submitted code inside an isolated sandbox environment.  
+Safe-Box is a web-based platform designed to securely execute user-submitted code inside an isolated sandbox environment.  
 It uses a FastAPI backend, a Windows sandbox runner, and a React-based frontend.
 
 ---
@@ -18,7 +18,7 @@ It uses a FastAPI backend, a Windows sandbox runner, and a React-based frontend.
 ## 📁 Project Structure
 
 ```
-SecureBox/
+Safe-Box/
 │
 ├── Backend/
 │   ├── main.py                # FastAPI application entry point
